@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Learning Blog</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header-top">
+        <h1 class="title">Student Learning Blog</h1>
+        <i data-lucide="book-open" class="icon-large indigo"></i>
+      </div>
+      <p class="subtitle">Explore knowledge across Science, Coding, and Lifestyle</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Search Bar -->
+    <div class="search-container">
+      <i data-lucide="search" class="icon-small gray"></i>
+      <input type="text" id="searchInput" placeholder="Search articles..." />
+    </div>
+
+    <!-- Category Buttons -->
+    <div class="categories" id="categoryButtons"></div>
+
+    <!-- Blog Posts -->
+    <div class="blog-grid" id="blogContainer"></div>
+
+    <!-- No Results Message -->
+    <div class="no-results hidden" id="noResults">
+      <i data-lucide="book-open" class="icon-large gray"></i>
+      <h3>No articles found</h3>
+      <p>Try adjusting your search or filter criteria</p>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 Student Learning Blog. Empowering students through knowledge.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
